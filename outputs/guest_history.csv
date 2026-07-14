@@ -1,0 +1,13 @@
+Date,Body_Temperature_F,Sleep_Hours,Water_Intake_L,Stress_Level,Energy_Level,Symptoms,Exercise_Minutes,Health_Score,Health_Status
+2026-07-14 14:32:00,99.4,5.0,2.0,2,High,Severe,13,73.2,Mild Risk
+2026-07-14 14:33,103.3,0.7,0.1,9,Medium,Severe,1,5.6,High Risk
+2026-07-14 14:34,97.6,8.9,2.7,2,High,,73,99.8,Healthy
+2026-07-14 15:00,99.9,7.0,2.0,4,Medium,,30,84.4,Mild Risk
+2026-07-14 17:29,98.6,7.0,2.0,4,Medium,,30,98.9,Healthy
+2026-07-14 17:43,98.6,7.0,2.0,4,Medium,,30,98.9,Healthy
+2026-07-14 17:50,98.6,7.0,2.0,4,Medium,,30,98.9,Healthy
+2026-07-14 17:54,98.6,7.0,2.0,4,Medium,,30,98.9,Healthy
+2026-07-14 17:58,98.6,7.0,2.0,4,Medium,,30,98.9,Healthy
+2026-07-14 17:58,98.6,7.0,2.0,4,High,Severe,30,88.0,Healthy
+2026-07-14 18:01,98.6,7.0,2.0,4,Medium,,30,98.9,Healthy
+2026-07-14 18:01,98.6,10.4,2.7,10,Low,Severe,2,65.1,Moderate Risk

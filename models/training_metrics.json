@@ -1,0 +1,7 @@
+{
+  "val_mae_points": 1.8063204362988472,
+  "val_loss": 0.0006042250897735357,
+  "epochs_trained": 131,
+  "train_samples": 850,
+  "val_samples": 150
+}
